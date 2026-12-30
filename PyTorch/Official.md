@@ -98,9 +98,10 @@ Docs
 | [Github](https://github.com/pytorch/examples)
 | [Docs](https://docs.pytorch.org/examples/)
                 |   View example projects for vision, text, RL, and more.
-```
-GitHub              Report bugs, request features, discuss issues, and more.
+- Github [pytorch/pytorch](https://github.com/pytorch/pytorch)
+                |   Report bugs, request features, discuss issues, and more.
 
+```
 PyTorchTraining     Further your education and career goals.
 PyTorchDiscuss      Browse and join discussions on deep learning with PyTorch.
 Newsletter          Stay up-to-date with the latest updates.
