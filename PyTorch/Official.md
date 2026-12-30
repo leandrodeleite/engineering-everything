@@ -46,6 +46,25 @@ Community
     ...
 ```
 
+
+---
+@PyTorch
+• Foundation [pytorch.org](https://pytorch.org/)
+
+### Foundation
+
+```
+Learn
+    Get Started
+    Tutorials
+    Learn the Basics
+    PyTorch Recipes
+    Intro to PyTorch – YouTube Series
+    Videos
+    PyTorch Certification
+```
+
+
 ---
 @PyTorch
 | [Resources](https://pytorch.org/resources)  
