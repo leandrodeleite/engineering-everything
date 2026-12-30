@@ -30,7 +30,9 @@ Install PyTorch
 
 User Guide
     PyTorch Overview
-    Get Started
+```
+- [Get Started](https://pytorch.org/get-started/locally/)
+```
     Learn the Basics
     PyTorch Main Components
     Torch.compile
@@ -55,7 +57,9 @@ Community
 
 ```
 Learn
-    Get Started
+```
+- [Get Started](https://pytorch.org/get-started/locally/)
+```
     Tutorials
     Learn the Basics
     PyTorch Recipes
