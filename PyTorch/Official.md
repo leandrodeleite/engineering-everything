@@ -27,8 +27,9 @@
 
 Install PyTorch
 | [Get Started](https://pytorch.org/get-started/locally/)
+
+[User Guide](https://docs.pytorch.org/docs/stable/user_guide/index.html)
 ```
-User Guide
     PyTorch Overview
 ```
 - [Get Started](https://pytorch.org/get-started/locally/)
