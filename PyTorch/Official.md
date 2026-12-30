@@ -54,21 +54,25 @@ Community
 
 ```
 PyTorchDocs         Access comprehensive developer documentation.
-PyTorchDiscuss      Browse and join discussions on deep learning with PyTorch.
-Slack               Discuss advanced topics.
 Tutorials           Get in-depth tutorials for beginners and advanced developers.
-中文文档             Docs and tutorials in Chinese, translated by the community.
-GitHub              Report bugs, request features, discuss issues, and more.
-파이토치(PyTorch)     Tutorials in Korean, translated by the community.
-日本語(PyTorch)      Tutorials in Japanese, translated by the community.
 Examples            View example projects for vision, text, RL, and more.
+GitHub              Report bugs, request features, discuss issues, and more.
+
+PyTorchTraining     Further your education and career goals.
+PyTorchDiscuss      Browse and join discussions on deep learning with PyTorch.
+Newsletter          Stay up-to-date with the latest updates.
+Slack               Discuss advanced topics.
+Dev Discussions     Forums used by PyTorch core developers and contributors  
+                    to the PyTorch codebase for technical discussions.
+MobileDemo          Check out the PyTorch Mobile demo app for iOS and Android.
+
+日本語(PyTorch)      Tutorials in Japanese, translated by the community.
+파이토치(PyTorch)     Tutorials in Korean, translated by the community.
+中文文档              Docs and tutorials in Chinese, translated by the community.
+
+DesignPhilosophy    PyTorch design principles for contributors and maintainers.
+Governance          Learn about the PyTorch governance hierarchy.
 Maintainers         Learn about the PyTorch core and module maintainers.
 ContributionGuide   Learn how you can contribute to PyTorch code and documentation.
-DesignPhilosophy    PyTorch design principles for contributors and maintainers.
-PyTorch Dev Discussions     Forums used by PyTorch core developers and contributors to the PyTorch codebase for technical discussions.
-Governance          Learn about the PyTorch governance hierarchy.
-MobileDemo          Check out the PyTorch Mobile demo app for iOS and Android.
-PyTorchTraining     Further your education and career goals.
-Newsletter          Stay up-to-date with the latest updates.
 ```
 
