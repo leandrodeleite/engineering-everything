@@ -72,6 +72,15 @@ Docs
 ```
 - [PyTorch](https://pytorch.org/docs)
 - [Domains](https://pytorch.org/domains/)
+    - Torchaudio
+    - torchtune
+    - torchvision
+    - torchrec
+    - torchCodec
+    - torchdata
+    - torchrl
+    - tensordict
+    - PyTorch on XLA Devices
 
 
 ---
