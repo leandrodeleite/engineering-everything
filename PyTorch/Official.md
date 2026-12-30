@@ -17,4 +17,5 @@
 - [Get Started](https://pytorch.org/get-started/locally/)
 - [Docs](https://pytorch.org/docs)
 - [Tutorials](https://pytorch.org/tutorials)
+- [Resources](https://pytorch.org/resources)  
 
