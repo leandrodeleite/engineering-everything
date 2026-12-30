@@ -70,15 +70,16 @@ Docs
 ```
 - [PyTorch](https://pytorch.org/docs)
 - [Domains](https://pytorch.org/domains/)
-    - Torchaudio
-    - torchtune
-    - torchvision
-    - torchrec
-    - torchCodec
-    - torchdata
-    - torchrl
-    - tensordict
+    - [Torchaudio](https://docs.pytorch.org/audio/stable/index.html)
+    - [torchtune](https://meta-pytorch.org/torchtune/stable/index.html)
+    - [torchvision](https://docs.pytorch.org/vision/stable/index.html)
+    - [torchrec](https://meta-pytorch.org/torchrec/)
+    - [torchCodec](https://meta-pytorch.org/torchcodec/stable/index.html)
+    - [torchdata](https://meta-pytorch.org/data/beta/index.html)
+    - [torchrl](https://docs.pytorch.org/rl/stable/index.html)
+    - [tensordict](https://docs.pytorch.org/tensordict/stable/)
     - PyTorch on XLA Devices
+    | [PyTorch on Cloud TPU](https://docs.cloud.google.com/tpu/docs/pytorch-on-tpu)
 
 
 ---
@@ -98,9 +99,7 @@ Docs
                 |   View example projects for vision, text, RL, and more.
 - Github [pytorch/pytorch](https://github.com/pytorch/pytorch)
                 |   Report bugs, request features, discuss issues, and more.
-
-
-PyTorch Training
+- PyTorch Training
 | https://training.linuxfoundation.org/full-catalog/?_sf_s=PyTorch
                 |   Further your education and career goals.
 
