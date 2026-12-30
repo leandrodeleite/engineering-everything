@@ -7,4 +7,5 @@ PyTorch
 • X [@PyTorch](https://x.com/pytorch)
 • Foundation [pytorch.org](https://pytorch.org/)
 | Community, Blog and News, About
+| [Projects](https://pytorch.org/projects/)  
 
