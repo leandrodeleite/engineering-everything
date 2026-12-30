@@ -25,9 +25,9 @@
 
 ### Documentation
 
-```
 Install PyTorch
-
+| [Get Started](https://pytorch.org/get-started/locally/)
+```
 User Guide
     PyTorch Overview
 ```
