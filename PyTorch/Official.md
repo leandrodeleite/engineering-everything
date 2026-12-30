@@ -1,8 +1,10 @@
 
 ---
-Official
+PyTorch  
 • Youtube [@PyTorch](https://www.youtube.com/@PyTorch)
 | [Courses](https://www.youtube.com/@PyTorch/courses)
 | [Playlists](https://www.youtube.com/@PyTorch/playlists)
 • X [@PyTorch](https://x.com/pytorch)
+• Foundation [pytorch.org](https://pytorch.org/)
+| Community, Blog and News, About
 
