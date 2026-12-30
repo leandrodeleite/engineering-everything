@@ -15,4 +15,5 @@
 | [Project](https://pytorch.org/projects/pytorch/)
 
 - [Get Started](https://pytorch.org/get-started/locally/)
+- [Docs](https://pytorch.org/docs)
 
