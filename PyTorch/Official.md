@@ -62,8 +62,8 @@ Learn
 - [Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html)
 - [PyTorch Recipes](https://docs.pytorch.org/tutorials/recipes_index.html)
 - [Intro to PyTorch – YouTube Series](https://docs.pytorch.org/tutorials/beginner/introyt/introyt_index.html)
-```
-    Videos
+- Videos | Webinars | 404
+
     PyTorch Certification
 ```
 
