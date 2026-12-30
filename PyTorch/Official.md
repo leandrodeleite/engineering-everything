@@ -41,10 +41,8 @@ Install PyTorch
 [Reference API](https://docs.pytorch.org/docs/stable/pytorch-api.html)
 
 [Developer Notes](https://docs.pytorch.org/docs/stable/notes.html)
-```
-Community
-    ...
-```
+
+[Community](https://docs.pytorch.org/docs/stable/community/index.html)
 
 
 ---
