@@ -38,9 +38,8 @@ Install PyTorch
 - [Developer Notes](https://docs.pytorch.org/docs/stable/notes.html)
 - [Accelerator Integration](https://docs.pytorch.org/docs/stable/accelerator/index.html)
 
+[Reference API](https://docs.pytorch.org/docs/stable/pytorch-api.html)
 ```
-Reference API
-    ...
 Developer Notes
     ...
 Community
