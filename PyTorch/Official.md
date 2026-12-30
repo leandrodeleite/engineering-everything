@@ -59,8 +59,8 @@ Community
 Learn
 ```
 - [Get Started](https://pytorch.org/get-started/locally/)
+- [Tutorials](https://pytorch.org/tutorials)
 ```
-    Tutorials
     Learn the Basics
     PyTorch Recipes
     Intro to PyTorch – YouTube Series
@@ -86,8 +86,9 @@ Docs
 
 - [PyTorch Docs](https://pytorch.org/docs)
                 |   Access comprehensive developer documentation.
+- [Tutorials](https://pytorch.org/tutorials)
+                |   Get in-depth tutorials for beginners and advanced developers.
 ```
-Tutorials           Get in-depth tutorials for beginners and advanced developers.
 Examples            View example projects for vision, text, RL, and more.
 GitHub              Report bugs, request features, discuss issues, and more.
 
