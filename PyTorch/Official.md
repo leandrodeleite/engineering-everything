@@ -64,6 +64,12 @@ Learn
     PyTorch Certification
 ```
 
+```
+Docs
+    PyTorch
+    Domains
+```
+
 
 ---
 @PyTorch
