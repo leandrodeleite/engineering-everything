@@ -32,8 +32,8 @@ Install PyTorch
 - [PyTorch Overview](https://docs.pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html)
 - [Get Started](https://pytorch.org/get-started/locally/)
 - [Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html)
+- [PyTorch Main Components](https://docs.pytorch.org/docs/stable/user_guide/pytorch_main_components.html)
 ```
-    PyTorch Main Components
     Torch.compile
     Torch.export
     Developer Notes
