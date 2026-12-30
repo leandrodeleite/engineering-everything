@@ -71,9 +71,7 @@ Learn
 Docs
 ```
 - [PyTorch](https://pytorch.org/docs)
-```
-    Domains
-```
+- [Domains](https://pytorch.org/domains/)
 
 
 ---
