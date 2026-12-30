@@ -60,8 +60,8 @@ Learn
 - [Get Started](https://pytorch.org/get-started/locally/)
 - [Tutorials](https://pytorch.org/tutorials)
 - [Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html)
+- [PyTorch Recipes](https://docs.pytorch.org/tutorials/recipes_index.html)
 ```
-    PyTorch Recipes
     Intro to PyTorch – YouTube Series
     Videos
     PyTorch Certification
