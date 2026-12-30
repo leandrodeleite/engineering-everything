@@ -99,8 +99,12 @@ Docs
 - Github [pytorch/pytorch](https://github.com/pytorch/pytorch)
                 |   Report bugs, request features, discuss issues, and more.
 
+
+PyTorch Training
+| https://training.linuxfoundation.org/full-catalog/?_sf_s=PyTorch
+                |   Further your education and career goals.
+
 ```
-PyTorchTraining     Further your education and career goals.
 PyTorchDiscuss      Browse and join discussions on deep learning with PyTorch.
 Newsletter          Stay up-to-date with the latest updates.
 Slack               Discuss advanced topics.
