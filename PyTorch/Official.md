@@ -54,9 +54,8 @@ Community
 
 ### Foundation
 
-```
-Learn
-```
+
+*Learn*
 - [Get Started](https://pytorch.org/get-started/locally/)
 - [Tutorials](https://pytorch.org/tutorials)
 - [Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html)
@@ -65,9 +64,8 @@ Learn
 - Videos | Webinars | 404
 - [PyTorch Certification](https://pytorch.org/pytorch-certification/)
 
-```
-Docs
-```
+
+*Docs*
 - [PyTorch](https://pytorch.org/docs)
 - [Domains](https://pytorch.org/domains/)
     - [Torchaudio](https://docs.pytorch.org/audio/stable/index.html)
