@@ -70,7 +70,9 @@ Learn
 
 ```
 Docs
-    PyTorch
+```
+- [PyTorch](https://pytorch.org/docs)
+```
     Domains
 ```
 
@@ -81,8 +83,10 @@ Docs
 
 ### Developer Resources
 
+
+- [PyTorch Docs](https://pytorch.org/docs)
+                |   Access comprehensive developer documentation.
 ```
-PyTorchDocs         Access comprehensive developer documentation.
 Tutorials           Get in-depth tutorials for beginners and advanced developers.
 Examples            View example projects for vision, text, RL, and more.
 GitHub              Report bugs, request features, discuss issues, and more.
