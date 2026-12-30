@@ -87,8 +87,11 @@ Docs
                 |   Access comprehensive developer documentation.
 - [Tutorials](https://pytorch.org/tutorials)
                 |   Get in-depth tutorials for beginners and advanced developers.
+- Examples 
+| [Github](https://github.com/pytorch/examples)
+| [Docs](https://docs.pytorch.org/examples/)
+                |   View example projects for vision, text, RL, and more.
 ```
-Examples            View example projects for vision, text, RL, and more.
 GitHub              Report bugs, request features, discuss issues, and more.
 
 PyTorchTraining     Further your education and career goals.
