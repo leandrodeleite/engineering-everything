@@ -33,12 +33,12 @@ Install PyTorch
 - [Get Started](https://pytorch.org/get-started/locally/)
 - [Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html)
 - [PyTorch Main Components](https://docs.pytorch.org/docs/stable/user_guide/pytorch_main_components.html)
-```
-    Torch.compile
-    Torch.export
-    Developer Notes
-    Accelerator Integration
+- [Torch.compile](https://docs.pytorch.org/docs/stable/user_guide/torch_compiler/torch.compiler.html)
+- [Torch.export](https://docs.pytorch.org/docs/stable/user_guide/torch_compiler/export.html)
+- [Developer Notes](https://docs.pytorch.org/docs/stable/notes.html)
+- [Accelerator Integration](https://docs.pytorch.org/docs/stable/accelerator/index.html)
 
+```
 Reference API
     ...
 Developer Notes
