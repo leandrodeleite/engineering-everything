@@ -97,22 +97,34 @@ Install PyTorch
 - PyTorch Training
 | https://training.linuxfoundation.org/full-catalog/?_sf_s=PyTorch
                 |   Further your education and career goals.
-
-```
-PyTorchDiscuss      Browse and join discussions on deep learning with PyTorch.
-Newsletter          Stay up-to-date with the latest updates.
-Slack               Discuss advanced topics.
-Dev Discussions     Forums used by PyTorch core developers and contributors  
+-
+- [PyTorchDiscuss](https://discuss.pytorch.org/)
+                |   Browse and join discussions on deep learning with PyTorch.
+- [Newsletter](https://pytorch.org/newsletter/)
+                |   Stay up-to-date with the latest updates.
+- [Slack](https://pytorch.slack.com/signup#/domain-signup)
+                |   Discuss advanced topics.
+- [Dev Discussions](https://dev-discuss.pytorch.org/)
+                |   Forums used by PyTorch core developers and contributors
                     to the PyTorch codebase for technical discussions.
-MobileDemo          Check out the PyTorch Mobile demo app for iOS and Android.
-
-日本語(PyTorch)      Tutorials in Japanese, translated by the community.
-파이토치(PyTorch)     Tutorials in Korean, translated by the community.
-中文文档              Docs and tutorials in Chinese, translated by the community.
-
-DesignPhilosophy    PyTorch design principles for contributors and maintainers.
-Governance          Learn about the PyTorch governance hierarchy.
-Maintainers         Learn about the PyTorch core and module maintainers.
-ContributionGuide   Learn how you can contribute to PyTorch code and documentation.
-```
+- MobileDemo
+| Github [pytorch/android-demo-app](https://github.com/pytorch/android-demo-app)
+| [pytorch.org/mobile)](https://pytorch.org/mobile)
+                |   Check out the PyTorch Mobile demo app for iOS and Android.
+-
+- [日本語(PyTorch)](https://yutaroogawa.github.io/pytorch_tutorials_jp/)
+                |   Tutorials in Japanese, translated by the community.
+- [파이토치(PyTorch)](https://tutorials.pytorch.kr/)
+                |   Tutorials in Korean, translated by the community.
+- [中文文档](https://bit.ly/ptslack)
+                |   Docs and tutorials in Chinese, translated by the community.
+-
+- [DesignPhilosophy](https://docs.pytorch.org/docs/main/community/design.html)
+                |   PyTorch design principles for contributors and maintainers.
+- [Governance](https://docs.pytorch.org/docs/main/community/governance.html)
+                |   Learn about the PyTorch governance hierarchy.
+- [Maintainers](https://docs.pytorch.org/docs/main/community/persons_of_interest.html)
+                |   Learn about the PyTorch core and module maintainers.
+- [ContributionGuide](https://docs.pytorch.org/docs/main/community/contribution_guide.html)
+                |   Learn how you can contribute to PyTorch code and documentation.
 
