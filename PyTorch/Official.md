@@ -29,9 +29,7 @@ Install PyTorch
 | [Get Started](https://pytorch.org/get-started/locally/)
 
 [User Guide](https://docs.pytorch.org/docs/stable/user_guide/index.html)
-```
-    PyTorch Overview
-```
+- [PyTorch Overview](https://docs.pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html)
 - [Get Started](https://pytorch.org/get-started/locally/)
 ```
     Learn the Basics
