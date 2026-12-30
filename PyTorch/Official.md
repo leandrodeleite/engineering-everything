@@ -31,8 +31,8 @@ Install PyTorch
 [User Guide](https://docs.pytorch.org/docs/stable/user_guide/index.html)
 - [PyTorch Overview](https://docs.pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html)
 - [Get Started](https://pytorch.org/get-started/locally/)
+- [Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html)
 ```
-    Learn the Basics
     PyTorch Main Components
     Torch.compile
     Torch.export
@@ -59,8 +59,8 @@ Learn
 ```
 - [Get Started](https://pytorch.org/get-started/locally/)
 - [Tutorials](https://pytorch.org/tutorials)
+- [Learn the Basics](https://docs.pytorch.org/tutorials/beginner/basics/intro.html)
 ```
-    Learn the Basics
     PyTorch Recipes
     Intro to PyTorch – YouTube Series
     Videos
