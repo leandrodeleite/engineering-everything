@@ -14,3 +14,10 @@
 
 *Plan and Build Robust Data Systems*
 
+
+```
+   I    Foundation and Building Blocks  
+  II    The Data Engineering Lifecycle in Depth  
+ III    Security, Privacy, and the Future of Data Engineering  
+```
+
