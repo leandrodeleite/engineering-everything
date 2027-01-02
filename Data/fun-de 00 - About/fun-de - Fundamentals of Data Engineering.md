@@ -25,3 +25,12 @@
     Preface  
 ```
 
+```
+ I  Foundation and Building Blocks  
+
+ 1  Data Engineering Described  
+ 2  The Data Engineering Lifecycle  
+ 3  Designing Good Data Architecture  
+ 4  Choosing Technologies Across the Data Engineering Lifecycle   
+```
+
