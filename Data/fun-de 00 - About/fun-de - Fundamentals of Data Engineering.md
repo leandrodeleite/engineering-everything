@@ -3,7 +3,7 @@
 `fun-de`
 | Joe Reis
 , Matt Housley
-| OReilly
+| [OReilly](https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/)
 | 2022
 | 450p
 
