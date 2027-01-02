@@ -51,3 +51,8 @@ III Security, Privacy, and the Future of Data Engineering
 11  The Future of Data Engineering    
 ```
 
+```
+    Appendix  
+A   Serialization and Compression Techinical Details  
+B   Cloud Networking  
+```
