@@ -4,6 +4,9 @@
 | [Joe Reis](https://www.oreilly.com/search/?q=author%3A%22Joe%20Reis%22&order_by=relevance&rows=50)
 , [Matt Housley](https://www.oreilly.com/search/?q=author%3A%22Matt%20Housley%22&order_by=relevance&rows=100)
 | [OReilly](https://www.oreilly.com/library/view/fundamentals-of-data/9781098108298/)
+, Errata 
+  [978](https://www.oreilly.com/catalog/errata.csp?isbn=9781098108304)
+  [063](https://www.oreilly.com/catalog/errata.csp?isbn=0636920558767)
 | 2022
 | 450p
 
