@@ -34,3 +34,13 @@
  4  Choosing Technologies Across the Data Engineering Lifecycle   
 ```
 
+```
+II  The Data Engineering Lifecycle in Depth  
+
+ 5  Data Generation in Source Systems  
+ 6  Storage  
+ 7  Ingestion  
+ 8  Queries, Modeling, and Transformation  
+ 9  Serving Data for Analytics, Machine Learning, and Reverse ETL  
+```
+
