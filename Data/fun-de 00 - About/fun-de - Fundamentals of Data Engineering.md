@@ -9,6 +9,10 @@
   [063](https://www.oreilly.com/catalog/errata.csp?isbn=0636920558767)
 | 2022
 | 450p
+• [OReilly](https://www.oreilly.com/videos/fundamentals-of-data/9781663732354/)
+| 2023
+| 17h29m
+
 
 ## Fundamentals of Data Engineering
 
