@@ -44,3 +44,10 @@ II  The Data Engineering Lifecycle in Depth
  9  Serving Data for Analytics, Machine Learning, and Reverse ETL  
 ```
 
+```
+III Security, Privacy, and the Future of Data Engineering  
+
+10  Security and Privacy  
+11  The Future of Data Engineering    
+```
+
